@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+סטודיו עיצוב גרפי יצירתי המתמחה בעיצוב גרפי בקנבה מותאם אישית. זהות ויזואלית מרשימה, מודרנית ומקצועית שתבדל אתכם מהמתחרים. גלו את הסטודיו עכשיו!
+
+### תיק עבודות
+https://example.com/portfolio
+תיק עבודות עשיר ומגוון הכולל עיצוב לוגו לסטארטאפ, חומרי שיווק לאירועים, ברושורים ומצגות. כל פרויקט מספר סיפור ויזואלי ייחודי. התרשמו מהיצירתיות שלנו!
+
+### שירותים
+https://example.com/services
+מעיצוב גרפי לארגונים ללא מטרות רווח ועד ברושורים ומצגות בקנבה — שירותי עיצוב מקצועיים ומותאמים אישית לכל לקוח. בחרו את החבילה המושלמת עבורכם היום!
+
+### צור קשר
+https://example.com/contact
+רוצים עיצוב גרפי שיעשה רושם? צרו קשר עכשיו ונבנה יחד זהות ויזואלית מרהיבה המותאמת בדיוק לצרכים שלכם. נשמח לשמוע על הפרויקט שלכם ולהציע הצעת מחיר!
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
